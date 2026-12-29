@@ -1,0 +1,40 @@
+// Optional real-browser check. Install Playwright separately; it is not a runtime dependency.
+import assert from 'node:assert/strict';
+import {setup} from './harness.js';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');
+const cleanup=[];const ctx=await setup({after:fn=>cleanup.push(fn)});
+let browser;
+try {
+  browser=await chromium.launch({headless:true});const page=await browser.newPage();const errors=[];
+  page.on('pageerror',error=>errors.push(error.message));
+  const login=async()=>{await page.goto(ctx.url);await page.getByLabel('Access token',{exact:true}).fill(ctx.settings.ownerToken);await page.getByRole('button',{name:'Connect',exact:true}).click();await page.getByRole('button',{name:'Conversation',exact:true}).waitFor();};
+  await login();await page.getByRole('button',{name:'Settings',exact:true}).click();
+  await page.getByLabel('API base URL',{exact:true}).first().fill(ctx.fake.url+'/v1');
+  await page.getByLabel('Model name',{exact:true}).fill('synthetic-fixture');
+  await page.getByRole('button',{name:'Save settings'}).click();await page.getByText('Settings saved.',{exact:true}).waitFor();
+  await page.getByRole('button',{name:'Conversation',exact:true}).click();
+  await page.getByLabel('Your message').fill('Remember our evening lighting preference.');await page.getByRole('button',{name:'Send',exact:true}).click();
+  await page.getByText('Mabel: Remembered: Evening lighting preference.',{exact:false}).waitFor();
+  await page.getByLabel('Your message').fill('Create an evening lights routine.');await page.getByRole('button',{name:'Send',exact:true}).click();
+  await page.getByText('Mabel: “Evening lights” is a draft.',{exact:false}).waitFor();
+  await page.getByRole('button',{name:'Routines',exact:true}).click();await page.getByRole('button',{name:'Test without running'}).click();
+  await page.getByRole('button',{name:'Approve this revision'}).click();await page.getByRole('button',{name:'Run now'}).waitFor();
+  assert.equal(ctx.fake.actions.length,0);
+  await ctx.restart();await login();await page.getByRole('button',{name:'Household memory',exact:true}).click();
+  await page.getByText('We prefer warm, dim lights in the evening.',{exact:true}).waitFor();
+  await page.getByText('Add a document',{exact:true}).click();
+  await page.getByLabel('Document title').fill('Appliance guide');
+  await page.getByLabel('Document text').fill('A synthetic lamp uses an amber diffuser.');
+  await page.getByRole('button',{name:'Save document'}).click();
+  await page.locator('#documents').getByRole('heading',{name:'Appliance guide'}).waitFor();
+  await page.getByLabel('Search notes and documents').fill('diffuser');
+  await page.getByRole('button',{name:'Search library'}).click();
+  await page.getByText('Appliance guide, passage 1').waitFor();
+  await page.getByRole('button',{name:'Delete document'}).click();
+  await page.locator('#documents').getByRole('heading',{name:'Appliance guide'}).waitFor({state:'hidden'});
+  await page.getByRole('button',{name:'Routines',exact:true}).click();await page.getByRole('button',{name:'Run now'}).click();await page.getByText('Routine completed.',{exact:true}).waitFor();
+  assert.equal(ctx.fake.actions.length,1);await page.getByRole('button',{name:'Show recent runs'}).click();
+  if(process.env.CORE_SCREENSHOT)await page.screenshot({path:process.env.CORE_SCREENSHOT,fullPage:true});
+  await page.setViewportSize({width:390,height:844});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  assert.deepEqual(errors,[]);console.log('PASS browser: sign-in, settings, conversation, memory, test, approve, restart, run, desktop/mobile layout.');
+} finally {await browser?.close();for(const close of cleanup)await close();}

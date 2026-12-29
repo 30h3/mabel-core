@@ -1,0 +1,15 @@
+*
+!Dockerfile
+!package.json
+!LICENSE
+!COMMERCIAL.md
+!TRADEMARKS.md
+!THIRD_PARTY_NOTICES.md
+!src/
+!src/**
+!web/
+!web/**
+!test/
+!test/**
+!demo/
+!demo/**

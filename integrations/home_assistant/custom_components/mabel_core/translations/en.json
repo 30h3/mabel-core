@@ -1,0 +1,11 @@
+{
+  "title": "Mabel Core",
+  "config": {
+    "step": {
+      "user": {"title": "Connect to Mabel Core", "description": "Enter Core's reachable URL and a client token from Core Settings. Use Home Assistant's own speech providers.", "data": {"url": "Core base URL", "token": "Client token"}},
+      "reconfigure": {"title": "Reconnect Mabel Core", "data": {"url": "Core base URL", "token": "Client token (required if the URL changes)"}}
+    },
+    "error": {"invalid_auth": "Core refused this token.", "client_required": "Create a client token in Core Settings; do not use the owner token.", "invalid_url": "Enter a valid URL and token.", "cannot_connect": "Could not reach Core."},
+    "abort": {"already_configured": "This Core is already configured.", "reconfigure_successful": "Configuration updated."}
+  }
+}

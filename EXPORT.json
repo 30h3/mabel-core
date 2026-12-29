@@ -1,0 +1,325 @@
+{
+  "files": [
+    {
+      "executable": false,
+      "path": ".dockerignore",
+      "sha256": "1477fdea7a8b8d16615b0a4280b5819783057562d112d08fa6ace16b1b32328e"
+    },
+    {
+      "executable": false,
+      "path": ".gitignore",
+      "sha256": "df9328d8ab06c478163b2443b249f210044d8cb6f0ef1e0569e29ccc10bb5a68"
+    },
+    {
+      "executable": false,
+      "path": "COMMERCIAL.md",
+      "sha256": "3819e96c2cefe945bfef394867ac9bb2e6bc00891af2cba5d838223db107aaed"
+    },
+    {
+      "executable": false,
+      "path": "CONTRIBUTING.md",
+      "sha256": "03a7e9cad6e4f4bb3afc5a6518fad011fa5451ecb5d931c6d4f5c235f6098437"
+    },
+    {
+      "executable": false,
+      "path": "Dockerfile",
+      "sha256": "74cb926153954084aa79b6d2c312c0c4ada0e7553d26ad107a0f937f7ad7ebde"
+    },
+    {
+      "executable": false,
+      "path": "LICENSE",
+      "sha256": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8"
+    },
+    {
+      "executable": false,
+      "path": "README.md",
+      "sha256": "e867267780208d0924f1c3c0082bb9803e55e153188654f463f73dc0c0e34977"
+    },
+    {
+      "executable": false,
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "f780b77cd2efdcff761bf10403e9142670b21d8eadb50afd5f2b8886c28b7282"
+    },
+    {
+      "executable": false,
+      "path": "TRADEMARKS.md",
+      "sha256": "1e4d98c44a18b5822a822dc66d11f19635a91a35c4610f13359d2b8237fc08d6"
+    },
+    {
+      "executable": false,
+      "path": "compose.yaml",
+      "sha256": "a3cbf1c670198c56e34a1a42855d54c396b824563fff2e1bbaca1367bd2164c8"
+    },
+    {
+      "executable": false,
+      "path": "demo/household.json",
+      "sha256": "0b0b67b1e281f8720ceb2034f646800b4a4fb0572566bdf0892ec225a43d25b0"
+    },
+    {
+      "executable": false,
+      "path": "docs/API.md",
+      "sha256": "3557f20f403433c40afde78f24b2ba001adcd1417531303f283b37898cc03061"
+    },
+    {
+      "executable": false,
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "97ecb9def5e453b018b2a61ea96c29602a7c14d6df4bbf4f433c7bb082064e6d"
+    },
+    {
+      "executable": false,
+      "path": "docs/CONNECTORS.md",
+      "sha256": "9834a92220f6517ad60181b464cc765631bb61c27a7dbcf1a1e7a672935b690d"
+    },
+    {
+      "executable": false,
+      "path": "docs/KNOWLEDGE.md",
+      "sha256": "e7bcbece574a68f78477b077b9908e5701b22cd6786268395da5367c572444b4"
+    },
+    {
+      "executable": false,
+      "path": "docs/OPERATIONS.md",
+      "sha256": "b95f0c571f52c4012a7be22ded40d76f47d0137df294ac1b7da6c782cd1c8b72"
+    },
+    {
+      "executable": false,
+      "path": "docs/RELEASE.md",
+      "sha256": "71d1cf932ae2635223ebb3b86942b376cbdb2c748c753245cf490ad18644cd9f"
+    },
+    {
+      "executable": false,
+      "path": "docs/ROUTINES.md",
+      "sha256": "5ad3d4c4384dcd50a52aa6d12f86c3e8b72cd2d9b1a4cb991099cce0a74e8b68"
+    },
+    {
+      "executable": false,
+      "path": "docs/TOOLS.md",
+      "sha256": "e2b6fd56f98af94a26b02445b70eebe22d6f664ea71f76ddfb3914bf18f9d072"
+    },
+    {
+      "executable": false,
+      "path": "examples/client.mjs",
+      "sha256": "1eb53145d6aa49a164364c2fd24acb5f7166edc16c1396c75433525fd7d4ed5b"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/NOTICE.md",
+      "sha256": "9d88a6d7a746a867eb570112b5f30f6bd45b691fd58694267ec7301b6f1bfa92"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/__init__.py",
+      "sha256": "0be93edc0f3ac60817779c706067de92f6a492c4d06815acdcd14a30aa9de1bb"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/client.py",
+      "sha256": "636055210ea1bfc47dd21fb9d33cac8edd0136011ed4a1d01fe9dcdafa618be1"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/config_flow.py",
+      "sha256": "58baa06553c0fb7bbd7844f947245f76f77791a987939eda6d4b4555145484b3"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/conversation.py",
+      "sha256": "5d1b705e2b6b5a5cc2bcbc344d1ec41bd9dfb662ab1e26713577e9cfb958a7ba"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/manifest.json",
+      "sha256": "36d3a5374f35214d25beb2fbd21bcd6a2409bd64b02d8dcfde29d8bc1354be5f"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/strings.json",
+      "sha256": "1fce3f28c7d378fb6b1b3adcc67004991e04f1517ef4d615fbbdeb1e8f94f00a"
+    },
+    {
+      "executable": false,
+      "path": "integrations/home_assistant/custom_components/mabel_core/translations/en.json",
+      "sha256": "1fce3f28c7d378fb6b1b3adcc67004991e04f1517ef4d615fbbdeb1e8f94f00a"
+    },
+    {
+      "executable": false,
+      "path": "package.json",
+      "sha256": "1b9964566c3fda3189d544d776fc9b673c0d7453f010e83e2467141acae7b339"
+    },
+    {
+      "executable": true,
+      "path": "scripts/configure.sh",
+      "sha256": "48aa40740a717396b11cb7d5187ca0438a2c9d121bb149efee3c9d7f49f32ab6"
+    },
+    {
+      "executable": false,
+      "path": "scripts/demo.js",
+      "sha256": "1800d968c39ae98e7e715357f52c4d2e7f1e281061074701877f4bd77b7c4265"
+    },
+    {
+      "executable": false,
+      "path": "scripts/setup.js",
+      "sha256": "1986d881f8be3b6073f47296beee9a52978fedc28ad8a8c8eef68d61beb51e17"
+    },
+    {
+      "executable": false,
+      "path": "src/agent.js",
+      "sha256": "be22548fc613d7db2699f2167233f12a8a91924f311b935f8c9141424107ba91"
+    },
+    {
+      "executable": false,
+      "path": "src/config.js",
+      "sha256": "af9edfdbf82c8afa5aeb5ca63b01dcdb2fa28188b4439e2d7f361324bbd1eac3"
+    },
+    {
+      "executable": false,
+      "path": "src/connectors.js",
+      "sha256": "803b41f0e7560aec9e28a574e5032fd016977534a05f8f1e18cdf42a20257169"
+    },
+    {
+      "executable": false,
+      "path": "src/conversation.js",
+      "sha256": "804f36b9893306dc89e3ad2eca30af82b25c72ef1b94152f7e2ac813fc9f912b"
+    },
+    {
+      "executable": false,
+      "path": "src/errors.js",
+      "sha256": "59c5d0bb83e00e36faa077bce15de7e191d710bb76636248d9a4c3d891a3a305"
+    },
+    {
+      "executable": false,
+      "path": "src/home.js",
+      "sha256": "d8873a8850e27985d74c5530388477238f3d1d182534163f88727ce876087b84"
+    },
+    {
+      "executable": false,
+      "path": "src/knowledge.js",
+      "sha256": "0e40c8db4f6ea53142d4e813f4cfdfff84805fcd77d319a9c5fb8bcf2abe20f3"
+    },
+    {
+      "executable": false,
+      "path": "src/local-tools.js",
+      "sha256": "68b21079e38717f56a4592b9a5aa962b9854089de26e6c81106643e2dd8a5820"
+    },
+    {
+      "executable": false,
+      "path": "src/main.js",
+      "sha256": "c209668827fcfc9451e9d54bf3da1dc8a18e5d814bbf1f4904f6e2fd89017a45"
+    },
+    {
+      "executable": false,
+      "path": "src/policy.js",
+      "sha256": "bbc91701b671356b591e88b7d72e3d9bd66ad27f7f0a8ff263af81b3dd6494a1"
+    },
+    {
+      "executable": false,
+      "path": "src/providers.js",
+      "sha256": "236977e4479da40c969ed11968eece33ef4c7b58804d65bafe9f53831d2d0619"
+    },
+    {
+      "executable": false,
+      "path": "src/routines.js",
+      "sha256": "ec172e093b49051b3b6e4c6c6d5b41534421c0c58ce50e75c0f7d6529ac26963"
+    },
+    {
+      "executable": false,
+      "path": "src/runtime.js",
+      "sha256": "571877a77470112390e319ee3d56598f87d2b84e94fa43a6fdbbe35761e2af97"
+    },
+    {
+      "executable": false,
+      "path": "src/server.js",
+      "sha256": "344eff4146b9f4ab06801259a5db60a011de8f4affc99e3440b038ed133cb82e"
+    },
+    {
+      "executable": false,
+      "path": "src/store.js",
+      "sha256": "dfc9160a27e313fb47d867bb5f5cde2063fd67b8578dfaa5c53f2bec9c19248f"
+    },
+    {
+      "executable": false,
+      "path": "src/stream.js",
+      "sha256": "89682151bdbc2c25736b97c92e5bc256871d8adb33689884eebaae8799d813b0"
+    },
+    {
+      "executable": false,
+      "path": "src/triggers.js",
+      "sha256": "77f5564f34e435ca07bacbfd16ce90d1d9dab5c209b8ec94f3f4ebbb9f84aef9"
+    },
+    {
+      "executable": false,
+      "path": "src/utilities.js",
+      "sha256": "6c4e9759148b5e09d7e2d5818ece66b9883b6f14a87775f167fa724fee792890"
+    },
+    {
+      "executable": false,
+      "path": "test/acceptance.test.js",
+      "sha256": "a0c683cbdcb8c4ac0808240fccfbf39276d98ae58401721ce13f9067045bdb2e"
+    },
+    {
+      "executable": false,
+      "path": "test/connectors.test.js",
+      "sha256": "639b35410251cbaeb27c39d7869c3a45638290286fff418fd845dac697ea6419"
+    },
+    {
+      "executable": false,
+      "path": "test/conversation.test.js",
+      "sha256": "c87db7149ff6946894ab69cb58651acdd300e3562aa1d970bb60461b58d91eef"
+    },
+    {
+      "executable": false,
+      "path": "test/fakes.js",
+      "sha256": "516083b78af0037651429c4b01c8f7c510db991fda4cdfdc62ff3c2746b4c715"
+    },
+    {
+      "executable": false,
+      "path": "test/ha_client_test.py",
+      "sha256": "137fe7bc5e833435308506f406f01648b41f104431806779204924ab856898de"
+    },
+    {
+      "executable": false,
+      "path": "test/harness.js",
+      "sha256": "63dbaed24680990308950c0f981438530d4507e3d75d1e30aca3fdd2d646e861"
+    },
+    {
+      "executable": false,
+      "path": "test/knowledge.test.js",
+      "sha256": "4597033c6d6c3cf70e4334a474172b500facd67f8a8f699c570eb3a82d78d56c"
+    },
+    {
+      "executable": false,
+      "path": "test/release.test.js",
+      "sha256": "448c1a2e401013acd0bf0ddb6188a0b59c2f301762492535cd1ff100900294e4"
+    },
+    {
+      "executable": false,
+      "path": "test/routines.test.js",
+      "sha256": "e773e3d4f419c3c53322987ba0a0e848f7f5f4f657a5fdbb717214927dd9285b"
+    },
+    {
+      "executable": false,
+      "path": "test/security.test.js",
+      "sha256": "884ff36fbedfc1bd16049042c03b862e4850de8a234d65409c9e5a3dfcdfca03"
+    },
+    {
+      "executable": false,
+      "path": "test/web.smoke.mjs",
+      "sha256": "86a8cd6af17e8afce6ac37c38e89075510017554adc26f597f851a6b89350be7"
+    },
+    {
+      "executable": false,
+      "path": "web/app.js",
+      "sha256": "ebca6637a10378907cd73193c0100b307fe437d45f7540687033de36d9a50ac5"
+    },
+    {
+      "executable": false,
+      "path": "web/index.html",
+      "sha256": "c5c5c61b5f1779584d952823131e89979232f13c8e0cb34ea255c4eae4a0c32f"
+    },
+    {
+      "executable": false,
+      "path": "web/style.css",
+      "sha256": "b0d58b3d53f3dfe4472f3920609cf5d4ec31391c400dba1ad17c7f3de391b09f"
+    }
+  ],
+  "format": 1
+}

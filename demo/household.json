@@ -1,0 +1,13 @@
+{
+  "description": "Entirely fictional household used for offline demonstrations and tests.",
+  "states": [
+    {"entity_id": "light.study", "state": "off", "attributes": {"friendly_name": "Study light"}},
+    {"entity_id": "switch.desk", "state": "off", "attributes": {"friendly_name": "Desk switch"}}
+  ],
+  "routine": {
+    "name": "Evening lights",
+    "description": "Set the study light to a warm, dim evening setting.",
+    "schedule": {"kind": "manual"},
+    "actions": [{"service": "light.turn_on", "entity_id": "light.study", "data": {"brightness_pct": 30, "color_temp_kelvin": 2700}}]
+  }
+}

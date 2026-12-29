@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mabel Core</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body><header><h1>Mabel Core</h1><p>Your household assistant, on your computer.</p><span id="connection">Sign in to begin</span><button id="logout" hidden>Sign out</button></header>
+<main>
+<section id="login"><h2>Connect to your Core</h2><p>Paste the owner token from your local <code>.env</code>, or a client token given to you by the owner.</p><form id="login-form"><label>Access token <input id="token" type="password" autocomplete="off" required></label><button>Connect</button></form></section>
+<div id="workspace" hidden><nav aria-label="Sections"><button data-page="chat" aria-current="page">Conversation</button><button data-page="memory">Household memory</button><button data-page="routines">Routines</button><button data-page="settings" id="settings-tab">Settings</button></nav>
+<section id="chat" class="page"><h2>Conversation</h2><p>Try “Remember that we prefer warm lights in the evening.” Then ask for a routine using your allowed Home Assistant entities.</p><aside id="timer-list" aria-label="Timers"></aside>
+<div id="messages" role="log" aria-live="polite"></div><form id="chat-form"><label>Your message <textarea id="message" rows="3" required maxlength="8000"></textarea></label><div class="actions"><button id="send">Send</button><button type="button" id="stop">Stop</button><button type="button" id="new-chat">New conversation</button><button type="button" id="record">Record voice</button></div></form></section>
+<section id="memory" class="page" hidden><h2>Household memory</h2><p>Notes are shared with household clients and sent to your configured model when relevant.</p><form id="memory-form"><label>Title <input id="memory-title" required maxlength="200"></label><label>Note or preference <textarea id="memory-body" required maxlength="8000"></textarea></label><button>Save note</button></form><div id="memories"></div>
+<h3>Household reference library</h3>
+<form id="search-form"><label>Search notes and documents<input id="query" required maxlength="500"></label><button>Search library</button></form>
+<div id="passages"></div>
+<div id="documents"></div>
+<div id="library-owner" hidden>
+<details><summary>Add a document</summary>
+<p>Household clients can search these documents. Excerpts may be sent to the model when answering questions.</p>
+<form id="document-form"><label>Document title<input required id="doc-title" maxlength="200"></label>
+<label>Source or reference (optional)<input id="doc-source" maxlength="500"></label>
+<label>Document text<textarea required id="doc-text" rows="6" maxlength="100000"></textarea></label>
+<button>Save document</button></form></details>
+<h3>Review suggested memories</h3>
+<p>Send your recent messages from this conversation to your chosen model. Each suggestion needs your approval before the household can see it.</p>
+<button id="suggest" type="button">Suggest memories from this conversation</button><div id="drafts"></div>
+</div></section>
+<section id="routines" class="page" hidden><h2>Routines</h2><p>Ask for a routine in Conversation. Test it without changing devices, review every action, then approve the exact revision. Only the owner can approve.</p><button id="refresh-routines">Refresh routines</button><div id="routine-list"></div></section>
+<section id="settings" class="page" hidden><h2>Settings</h2><p>Use any compatible local or hosted model. URLs below are server-side URLs. Base URLs include <code>/v1</code> for OpenAI-compatible providers. Blank secrets are kept only for unchanged URLs. Re-enter credentials if you change an endpoint.</p><form id="settings-form">
+<fieldset><legend>Model</legend><label>API base URL <input name="providerUrl" type="url" placeholder="http://model-server:8080/v1"></label><label>Model name <input name="model"></label><label>API key (optional for local models) <input name="providerKey" type="password" autocomplete="off"></label></fieldset>
+<fieldset><legend>Home Assistant</legend><label>Base URL <input name="haUrl" type="url" placeholder="http://homeassistant:8123"></label><label>Long-lived access token <input name="haToken" type="password" autocomplete="off"></label><label>Allowed entity IDs, separated by commas <textarea name="entities" placeholder="light.study, switch.desk"></textarea></label><label>Household timezone <input name="zone" placeholder="UTC"></label></fieldset>
+<details><summary>Optional speech providers</summary><p>Home Assistant can use its own local speech pipeline without these. Browser recording uses your configured transcription provider; playback uses your configured speech provider.</p><fieldset><legend>Speech to text</legend><label>API base URL <input name="sttUrl" type="url"></label><label>Model <input name="sttModel"></label><label>API key <input name="sttKey" type="password" autocomplete="off"></label></fieldset><fieldset><legend>Text to speech</legend><label>API base URL <input name="ttsUrl" type="url"></label><label>Model <input name="ttsModel"></label><label>Voice name <input name="ttsVoice"></label><label>API key <input name="ttsKey" type="password" autocomplete="off"></label></fieldset></details><button>Save settings</button></form>
+<h3>Client access</h3><p>Create a separate token for Home Assistant or each third-party client. These clients can converse and propose routines, but cannot approve them.</p><form id="client-form"><label>Client name <input id="client-name" required maxlength="100"></label><button>Create client token</button></form><output id="client-token"></output><div id="clients"></div></section>
+</div><p id="notice" role="status" aria-live="polite"></p></main><footer>Source-available · Free for noncommercial use · <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noreferrer">PolyForm Noncommercial 1.0.0</a></footer></body></html>
